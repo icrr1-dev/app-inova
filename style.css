@@ -1,0 +1,27 @@
+.hero-section {
+    min-height: 100vh; 
+    display: flex;
+    align-items: center; 
+    padding-top: 56px; 
+    background: linear-gradient(135deg, #b0cae2 0%, #1e4080 100%);
+}
+.card-body .bi {
+    font-size: 4rem;
+    color: var(--bs-primary); 
+}
+.card-header {
+    border-bottom: 0;
+}
+.card-title small {
+    font-size: 60%;
+}
+.pricing-card-title {
+    font-size: 2.5rem;
+}
+footer .list-unstyled li a:hover {
+    color: #fff !important; 
+}
+
+footer .fs-4:hover {
+    color: #fff !important; 
+}
